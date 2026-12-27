@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roadmap — Ogbomọ́</title>
+<meta name="description" content="Ogbomọ́'s four-phase plan: schools and colour-coded bins, a recycling partner, a smart sensor bin with rewards, and a long-term waste-to-electricity site for Ogbomosoland.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="main.css">
+<style>
+  .rm-note { max-width:760px; margin:0 auto 1.6rem; background:var(--gold-soft); border:1px solid #E6D3A6; border-radius:8px; padding:0.85rem 1.1rem; font-size:0.88rem; }
+  .rm-list { max-width:760px; margin:0 auto; display:flex; flex-direction:column; gap:1.2rem; position:relative; }
+  .rm-card { border:1px solid var(--line); border-radius:var(--radius); background:#fff; box-shadow:var(--shadow-card); padding:1.5rem 1.6rem; display:grid; grid-template-columns:auto 1fr; gap:0 1.2rem; }
+  .rm-num { font-family:'Unbounded', sans-serif; font-size:1.6rem; color:var(--gold); line-height:1; padding-top:0.2rem; }
+  .rm-card h2 { font-size:1.15rem; margin:0 0 0.35rem; }
+  .rm-status { display:inline-block; font-family:'Space Mono', monospace; font-size:0.68rem; text-transform:uppercase; letter-spacing:0.03em; padding:0.22rem 0.6rem; border-radius:999px; margin-bottom:0.7rem; }
+  .rm-s-next { background:var(--indigo-soft); color:var(--indigo); }
+  .rm-s-planned { background:var(--gold-soft); color:#93690F; }
+  .rm-s-future { background:#F4E6E1; color:var(--camwood); }
+  .rm-card p { color:var(--ink-soft); margin:0 0 0.6rem; line-height:1.65; }
+  .rm-card ul { color:var(--ink-soft); line-height:1.75; padding-left:1.15rem; margin:0 0 0.6rem; }
+  .rm-needs { font-size:0.84rem; border-top:1px dashed var(--line); margin-top:0.8rem; padding-top:0.7rem; color:var(--ink-soft); }
+  .rm-needs strong { color:var(--ink); }
+  .bin-dots { display:flex; gap:0.45rem; margin:0.3rem 0 0.8rem; }
+  .bin-dot { width:14px; height:14px; border-radius:50%; display:inline-block; }
+  .rm-today { max-width:760px; margin:2rem auto 0; border:1px solid var(--line); border-radius:var(--radius); background:var(--paper-tint); padding:1.3rem 1.5rem; }
+  .rm-today h2 { font-size:1.05rem; margin:0 0 0.5rem; }
+  .rm-today p, .rm-today li { color:var(--ink-soft); font-size:0.92rem; line-height:1.7; }
+  @media (max-width:560px) { .rm-card { grid-template-columns:1fr; } .rm-num { margin-bottom:0.4rem; } }
+</style>
+</head>
+<body>
+
+<div id="site-header-mount"></div>
+
+<main>
+  <section class="hero" style="padding-bottom:1.5rem;">
+    <div class="container hero-inner">
+      <span class="eyebrow">Ọ̀nà · Roadmap</span>
+      <h1>Where Ogbomọ́ is going</h1>
+      <p class="lede">We start small, with schools, and grow one proven step at a time toward cleaner streets and local power.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="container">
+      <div class="rm-note"><strong>Honest status.</strong> Every phase below is a plan. No school, recycling company or funder has signed up yet, and we have not built any bin or power equipment. We will update each label as things really happen.</div>
+
+      <div class="rm-list">
+
+        <article class="rm-card">
+          <div class="rm-num">1</div>
+          <div>
+            <span class="rm-status rm-s-next">Next · pilot planned</span>
+            <h2>Schools, education and colour-coded bins</h2>
+            <p>We begin with secondary schools. We teach pupils about sustainable development and how to sort waste, and we supply colour-coded bins so sorting is easy.</p>
+            <div class="bin-dots" aria-label="Bin colours">
+              <span class="bin-dot" style="background:#4C6B3F" title="Organic"></span>
+              <span class="bin-dot" style="background:#2B6E7A" title="Plastic"></span>
+              <span class="bin-dot" style="background:#8A6A3C" title="Paper"></span>
+              <span class="bin-dot" style="background:#5B5548" title="Glass and metal"></span>
+            </div>
+            <ul>
+              <li>Each school names one contact person who can sign in to the Ogbomọ́ portal.</li>
+              <li>Ogbomọ́ is the go-between: we provide the bins and the teaching, but we do not store or process waste ourselves.</li>
+              <li>Pupils learn with our <a href="education.html" style="color:var(--indigo);">education guides</a>, and the <a href="schools.html" style="color:var(--indigo);">sorting competition</a> can run alongside.</li>
+            </ul>
+            <p class="rm-needs"><strong>Needs:</strong> a first school (or a few) willing to try it, bins, printed guides, and permission from each school head.</p>
+          </div>
+        </article>
+
+        <article class="rm-card">
+          <div class="rm-num">2</div>
+          <div>
+            <span class="rm-status rm-s-planned">Planned · no partner yet</span>
+            <h2>A recycling company comes to the school</h2>
+            <p>When a bin is full, the school tells us in one of two ways: tap "bin is full" on the website, or scan the QR code beside the bin. That sends an alert to a recycling company, which collects the waste from the school.</p>
+            <ul>
+              <li>Schools do not need to transport anything.</li>
+              <li>Ogbomọ́ keeps the alert system and the records of what each school sorts.</li>
+              <li>The company would sell the material on to recyclers.</li>
+            </ul>
+            <p class="rm-needs"><strong>Needs:</strong> a registered recycling or waste-collection company that agrees to take part. We are still looking and have not signed anyone.</p>
+          </div>
+        </article>
+
+        <article class="rm-card">
+          <div class="rm-num">3</div>
+          <div>
+            <span class="rm-status rm-s-future">Future · needs funding</span>
+            <h2>Smart sensor recycling bins</h2>
+            <p>The bigger idea: smart bins in busy parts of Ogbomoso. A person drops in recyclable waste, a sensor checks that it is acceptable and tells them its weight in kilograms, and points appear in their account. When points reach a set amount, they can be paid out.</p>
+            <ul>
+              <li>Point values and the payout threshold are not decided yet.</li>
+              <li>We will test one bin first before building more.</li>
+              <li>Similar machines already work in Nigeria, which tells us the idea is realistic, but the cost is high.</li>
+            </ul>
+            <p class="rm-needs"><strong>Needs:</strong> grant or partner funding for the sensors and machines, a way to pay people safely, and sites such as markets and commercial areas that agree to host a bin.</p>
+          </div>
+        </article>
+
+        <article class="rm-card">
+          <div class="rm-num">4</div>
+          <div>
+            <span class="rm-status rm-s-future">Long-term · subject to permits</span>
+            <h2>Waste to electricity for homes without power</h2>
+            <p>Our long-term goal is a processing site in Ogbomosoland that turns waste into electricity, aiming to give communities with little or no supply a few hours of power a day, for example in the evening and early morning.</p>
+            <ul>
+              <li>A site for a warehouse and plant is being secured. We will share details once the land papers and approvals are in place.</li>
+              <li>The method will be chosen after a feasibility study, because it must be safe, clean and fit the amount of waste we can reliably collect.</li>
+              <li>It needs environmental approval before anything is built.</li>
+            </ul>
+            <p class="rm-needs"><strong>Needs:</strong> a feasibility study, environmental impact assessment and permits, significant investment, a steady supply of sorted waste from Phases 1 to 3, and engineering partners.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="rm-today">
+        <h2>What works today</h2>
+        <ul>
+          <li>The website and an AI waste-sorting helper that says "not sure" when it is unsure.</li>
+          <li>Education guides for households and schools.</li>
+          <li>A prototype wallet screen. It is for demonstration only and does not pay anyone yet.</li>
+        </ul>
+        <p>Want to be part of the first step? <a href="schools.html" style="color:var(--indigo);">Register your school's interest</a>, or <a href="contact.html" style="color:var(--indigo);">contact us</a> if you run a recycling company or want to support the project.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer-mount"></div>
+
+<script src="auth.js"></script>
+<script src="data-store.js"></script>
+<script src="components.js"></script>
+</body>
+</html>
