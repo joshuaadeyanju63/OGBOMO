@@ -8,6 +8,7 @@ const NAV_LINKS = [
   { href: 'index.html', label: 'Home' },
   { href: 'about.html', label: 'About' },
   { href: 'solution.html', label: 'Our Solution' },
+  { href: 'roadmap.html', label: 'Roadmap' },
   { href: 'education.html', label: 'Education' },
   { href: 'schedule-pickup.html', label: 'Schedule Pickup' },
   { href: 'wallet.html', label: 'Wallet' },
@@ -81,6 +82,7 @@ function renderFooter() {
           <div class="footer-col">
             <h4>Platform</h4>
             <a href="solution.html">Our Solution</a>
+            <a href="roadmap.html">Roadmap</a>
             <a href="schedule-pickup.html">Schedule Pickup</a>
             <a href="wallet.html">Wallet</a>
             <a href="hubs.html">Hub Locator</a>
